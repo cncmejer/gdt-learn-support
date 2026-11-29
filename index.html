@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GD&amp;T Learn – Support &amp; Privacy</title>
+<meta name="description" content="Support and privacy policy for GD&T Learn, a free iPhone app to learn GD&T symbols and check measured parts.">
+<style>
+  :root{--bg:#0b2756;--panel:#10336e;--line:#2a5299;--text:#eaf2ff;--muted:#a9c4f5;--accent:#22d3ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(160deg,#0b2756,#14408a) fixed;color:var(--text);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+    background-size:24px 24px}
+  .wrap{position:relative;max-width:760px;margin:0 auto;padding:32px 20px 48px}
+  header{text-align:center;margin-bottom:28px}
+  header h1{margin:8px 0 4px;font-size:32px}
+  header p{margin:0;color:var(--muted)}
+  nav{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+  nav a{color:var(--text);text-decoration:none;border:1.5px solid var(--text);padding:6px 14px;font-weight:600;font-size:14px}
+  nav a:hover{background:rgba(255,255,255,.1)}
+  section{background:rgba(16,51,110,.85);border:1.5px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:18px}
+  h2{margin:0 0 12px;font-size:22px;border-bottom:1.5px solid var(--line);padding-bottom:8px}
+  h3{margin:18px 0 6px;font-size:17px}
+  p,li{color:var(--text)}
+  ul{padding-left:22px;margin:6px 0 10px}
+  li{margin-bottom:4px}
+  a{color:var(--accent)}
+  .muted{color:var(--muted);font-size:14px}
+  .box{display:inline-block;border:1.5px solid var(--text);padding:0 6px;font-family:ui-monospace,Menlo,Consolas,monospace}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>GD&amp;T Learn</h1>
+    <p>Learn GD&amp;T symbols. Check your parts. Free for iPhone.</p>
+    <nav><a href="#about">About</a><a href="#support">Support</a><a href="#privacy">Privacy Policy</a></nav>
+  </header>
+
+  <section id="about">
+    <h2>About the app</h2>
+    <p>GD&amp;T Learn is a free app for machinists, inspectors, CNC programmers, and engineers. It is based on ASME Y14.5-2018 and works in inch or mm.</p>
+    <h3>Learn</h3>
+    <ul>
+      <li>Basics: feature control frame, datums, basic dimensions, MMC / LMC / RFS, Rule #1 and Rule #2</li>
+      <li>All 14 geometric symbols, each with a short explanation, a feature control frame, a tolerance zone picture, and a blueprint-style example drawing</li>
+      <li>Concentricity and symmetry are included for older drawings (removed in Y14.5-2018)</li>
+    </ul>
+    <h3>Check</h3>
+    <ul>
+      <li>Type your measured values. The result shows <b>PASS</b> (green) or <b>FAIL</b> (red).</li>
+      <li>True position with MMC bonus tolerance, flatness, straightness, circularity, cylindricity, perpendicularity, parallelism, angularity, profile of a line and surface (equal or unequal zone), circular and total runout, concentricity, and symmetry</li>
+      <li>Copy a result as text to paste into an email or note</li>
+    </ul>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <h3>How do I type a negative value?</h3>
+    <p>The iPhone number keypad has no minus key. Tap the <span class="box">±</span> button next to the field.</p>
+    <h3>How do I switch between inch and mm?</h3>
+    <p>Tap the <span class="box">in</span> / <span class="box">mm</span> button at the top of the screen. Values you already typed are converted. Learn examples stay in inch.</p>
+    <h3>Why does my result differ from the CMM report?</h3>
+    <p>Most checks use the high − low method on your readings. This is simple and slightly conservative, so a PASS in the app is a true pass. A CMM "minimum zone" result can be a little smaller. If a part fails by a small amount, check it on a CMM.</p>
+    <h3>Which standard does the app use?</h3>
+    <p>ASME Y14.5-2018. Drawings made to ISO GD&amp;T (ISO 1101) may have different rules. Always follow the standard noted on the drawing.</p>
+    <h3>Important</h3>
+    <p>GD&amp;T Learn is for learning and quick shop checks. It is not a replacement for a CMM, a calibrated inspection, or your company's quality procedure.</p>
+    <h3>Contact</h3>
+    <p>Questions, ideas, or a problem with the app? Please use the contact page: <a href="https://www.cncmultiaxis.com/contact">www.cncmultiaxis.com/contact</a></p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="muted">Effective date: November 29, 2026</p>
+    <p>This policy applies to the GD&amp;T Learn iPhone app ("the app"), developed by Dariusz Mejer.</p>
+    <h3>No data collected</h3>
+    <ul>
+      <li>The app does <b>not</b> collect, store, or share any personal information.</li>
+      <li>There is no account, no sign-in, no ads, no analytics, and no tracking.</li>
+      <li>The app does not use the internet to work. Your measured values are never sent anywhere.</li>
+      <li>The app does not use third-party SDKs or services.</li>
+    </ul>
+    <h3>Data on your device</h3>
+    <p>The values you type stay in the app's memory only while it is open, and are cleared when you close it. The app saves only 2 settings on your device: light/dark theme and inch/mm. These never leave your device.</p>
+    <h3>Copy result</h3>
+    <p>When you tap "Copy result," the result text is placed on your device clipboard. Where you paste it is your choice.</p>
+    <h3>Links</h3>
+    <p>The About page has links to this page and to the App Store. If you open them, they open in Safari or the App Store, which have their own privacy policies.</p>
+    <h3>Children</h3>
+    <p>The app collects no data from anyone, including children under 13.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+    <h3>Contact</h3>
+    <p><a href="https://www.cncmultiaxis.com/contact">www.cncmultiaxis.com/contact</a></p>
+  </section>
+
+  <footer>© 2026 Dariusz Mejer · GD&amp;T Learn</footer>
+</div>
+</body>
+</html>
